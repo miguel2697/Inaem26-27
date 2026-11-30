@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>Contacto</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="productos.html">Productos</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="carrito.html">Carrito</a>
+</nav>
+
+<main>
+    <h2>Contacta con nosotros</h2>
+
+    <form onsubmit="alert('Mensaje enviado'); return false;">
+
+        <input type="text"
+               placeholder="Tu nombre" required>
+
+        <input type="email"
+               placeholder="Tu correo electrónico" required>
+
+        <textarea placeholder="Escribe tu mensaje"
+                  required></textarea>
+
+        <button type="submit">Enviar mensaje</button>
+
+    </form>
+</main>
+
+<footer>
+    <p>© 2026 Mi Tienda Online</p>
+</footer>
+
+</body>
+</html>

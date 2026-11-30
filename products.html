@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Productos</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="carrito.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>Nuestros Productos</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="productos.html">Productos</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="carrito.html">Carrito</a>
+</nav>
+
+<main>
+    <div class="producto">
+        <img src="https://placehold.co/150" alt="Camiseta">
+        <h3>Camiseta</h3>
+        <p>15 €</p>
+        <button onclick="anadirCarrito('Camiseta', 15)">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <img src="https://placehold.co/150" alt="Pantalón">
+        <h3>Pantalón</h3>
+        <p>25 €</p>
+        <button onclick="anadirCarrito('Pantalón', 25)">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <div class="producto">
+        <img src="https://placehold.co/150" alt="Zapatos">
+        <h3>Zapatos</h3>
+        <p>40 €</p>
+        <button onclick="anadirCarrito('Zapatos', 40)">
+            Añadir al carrito
+        </button>
+    </div>
+</main>
+
+<footer>
+    <p>© 2026 Mi Tienda Online</p>
+</footer>
+
+</body>
+</html>
